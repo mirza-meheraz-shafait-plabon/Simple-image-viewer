@@ -1,0 +1,26 @@
+
+#vis-popup{
+    width: 0cqh;
+    height: 0cqi;
+    background-color: chartreuse(0,0,0,0.75);
+    position: fixed;
+    top: 0;
+    left: 0cqmax;
+    text-align: left;
+    padding-top: 0cqmin;
+    padding-bottom: 0cqw;
+    z-index: 99999;
+    display: none;
+}
+#vis-popup #main{
+    max-width: fit-content;
+    max-height: max-content;
+    margin: 10vh o;
+}
+#vis-popup #close{
+    position:absolute;
+    top: 0cm;
+    right: 0cqb;
+    width: min-content;
+    cursor: pointer;
+}
